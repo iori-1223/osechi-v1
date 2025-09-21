@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Java / Gradle
+/build/
+/out/
+*.class
+*.jar
+*.war
+.gradle/
